@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (supplied practice case),0,Pending Vivado run,Pending,Console and waveform screenshot
+T02,Missing or unknown input (synthetic X),X,Pending Vivado run,Pending,Console and waveform screenshot
+T03,Reset asserted with enable and data inputs HIGH (synthetic reset-priority case),0,Pending Vivado run,Pending,Console and waveform screenshot
